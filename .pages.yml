@@ -1,0 +1,20 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: proyectos
+    label: Proyectos de reformas
+    type: file
+    path: data/proyectos.json
+    format: json
+    fields:
+      - name: proyectos
+        label: Proyectos
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: Título, type: string }
+          - { name: categoria, label: Categoría (Cocinas, Baños, Apartamentos, Casas...), type: string }
+          - { name: precio, label: Precio (ej. 22.000.000 COP), type: string }
+          - { name: detalle, label: Detalle (barrio, m², duración), type: string }
+          - { name: imagen, label: Foto, type: image }
